@@ -1,0 +1,11 @@
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+
+# Arquivos temporários
+*.user
+*.suo
+*.vsidx
